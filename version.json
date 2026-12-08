@@ -5,7 +5,7 @@
   "changelog": "版本更新测试",
   "windows": {
     "url": "https://github.com/cooldev116/AndroidToolBoxUpdate/releases/download/v3.2.0/AndroidToolBox-3.2.0-Setup.exe",
-    "sha256": "sha256:a8a29e10917ed7b46112b7a322e1933cd13080a91c75b5f372da0a23b9c12aff"
+    "sha256": "a8a29e10917ed7b46112b7a322e1933cd13080a91c75b5f372da0a23b9c12aff"
   },
   "macos": {
     "url": "https://gitee.com/coolbod/android-tool-box/releases/download/v3.1.0/AndroidToolBox-3.1.0.dmg",
