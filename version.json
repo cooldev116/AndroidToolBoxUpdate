@@ -4,9 +4,11 @@
   "force": false,
   "changelog": "修复 JDK 探测；支持检查更新",
   "windows": {
-    "url": "https://gitee.com/coolbod/android-tool-box/releases/download/v3.1.0/AndroidToolBox-3.1.0-Setup.exe"
+    "url": "https://gitee.com/coolbod/android-tool-box/releases/download/v3.1.0/AndroidToolBox-3.1.0-Setup.exe",
+    "sha256": ""
   },
   "macos": {
-    "url": "https://gitee.com/coolbod/android-tool-box/releases/download/v3.1.0/AndroidToolBox-3.1.0.dmg"
+    "url": "https://gitee.com/coolbod/android-tool-box/releases/download/v3.1.0/AndroidToolBox-3.1.0.dmg",
+    "sha256": ""
   }
 }
