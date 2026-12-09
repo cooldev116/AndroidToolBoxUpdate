@@ -8,7 +8,7 @@
     "sha256": "a8a29e10917ed7b46112b7a322e1933cd13080a91c75b5f372da0a23b9c12aff"
   },
   "macos": {
-    "url": "https://github.com/cooldev116/AndroidToolBoxUpdate/releases/download/v3.2.0/AndroidToolBox-3.2.0.dmg",
+    "url": "https://gitee.com/coolbod/atbupdate/releases/download/v3.2.0/AndroidToolBox-3.2.0.dmg",
     "sha256": "0101b40d91a163db0f669e6232fa034176a08a410253a4f815881420e6d79824"
   }
 }
